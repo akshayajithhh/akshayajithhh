@@ -1,8 +1,14 @@
-# 💫 About Me:
-🎓 I'm Akshay, a B.Tech CSE student (KTU) with a strong interest in backend development and system design. I enjoy building things from scratch and sharpening my problem-solving skills through DSA and real projects.
+# Hi there, I'm Akshay 👋
+ 
+🎓 I'm a B.Tech CSE student (KTU) with a strong interest in backend development and system design. I enjoy building things from scratch and sharpening my problem-solving skills through DSA and real projects.
+ 
 🔧 I'm currently focused on backend engineering — building REST APIs, working with databases, and understanding how scalable systems are designed under the hood. My goal is to grow into a strong Backend Engineer with solid fundamentals in data structures, system design, and server-side architecture.
+ 
 🤝 I'm open to collaborating on backend/web projects, student tech initiatives, and open-source contributions where I can learn, contribute, and work with like-minded developers.
+ 
 🏍️ Beyond coding, I'm a moto enthusiast who loves motorcycles, automotive technology, and performance engineering — I'm always excited by how software and machines come together.
+ 
+---
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/__akshay_ajith_) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/akkssshhhayy) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/jobinselvanose/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akshayajithhh@gmail.com) 
