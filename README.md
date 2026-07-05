@@ -1,6 +1,6 @@
 # Hi there, I'm Akshay 👋
  
-🎓 I'm a B.Tech CSE student (KTU) with a strong interest in backend development and system design. I enjoy building things from scratch and sharpening my problem-solving skills through DSA and real projects.
+🎓 I'm a B.Tech CSE student (KTU) with a strong interest in backend development and system design. I enjoy building things from scratch and sharpening my problem-solving skills through real projects.
  
 🔧 I'm currently focused on backend engineering — building REST APIs, working with databases, and understanding how scalable systems are designed under the hood. My goal is to grow into a strong Backend Engineer with solid fundamentals in data structures, system design, and server-side architecture.
  
